@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Do Games Really Work?</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background-color:#eaf6ff;
+color:#333;
+}
+
+.topnav{
+position:fixed;
+top:0;
+width:100%;
+background-color:#003366;
+box-shadow:0 3px 5px rgba(0,0,0,0.3);
+z-index:999;
+}
+
+.topnav a{
+float:left;
+display:block;
+color:white;
+text-align:center;
+padding:16px 20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.topnav a:hover{
+background-color:#00aaff;
+}
+
+.header{
+text-align:center;
+padding:120px 20px 60px;
+background:linear-gradient(to right,#0099ff,#66ccff);
+color:white;
+}
+
+.header img{
+max-width:120px;
+margin-bottom:20px;
+}
+
+.header h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.header p{
+font-size:20px;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 25px;
+background:#003366;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#001f4d;
+}
+
+.row{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:30px;
+}
+
+.card{
+background:white;
+margin:15px;
+padding:20px;
+width:350px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+.card h2{
+color:#0099ff;
+margin-bottom:10px;
+}
+
+.card p{
+line-height:1.6;
+}
+
+.footer{
+text-align:center;
+padding:20px;
+background:#003366;
+color:white;
+margin-top:20px;
+}
+
+@media screen and (max-width:800px){
+.card{
+width:90%;
+}
+}
+
+@media screen and (max-width:600px){
+
+.topnav a{
+float:none;
+width:100%;
+}
+
+.header h1{
+font-size:35px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topnav">
+<a href="home.html">Home</a>
+<a href="algorithms.html">Algorithms</a>
+<a href="graphics.html">Graphics & Sound</a>
+<a href="ai.html">AI</a>
+<a href="physics.html">Physics</a>
+<a href="summary.html">Summary</a>
+</div>
+
+<div class="header">
+
+<img src="resources/images/gaming.webp" alt="Logo">
+
+<h1>How Do Games Really Work?</h1>
+
+<p>
+Discover what happens behind the screen when you play video games.
+Learn about programming, graphics, sound, artificial intelligence
+and physics through fun and interactive learning.
+</p>
+
+<a href="algorithms.html" class="btn">Start Learning</a>
+
+</div>
+
+<div class="row">
+
+<div class="card">
+<img src="resources/images/behind.jpg" alt="Gaming">
+
+<h2>Behind The Screen</h2>
+
+<p>
+Have you ever wondered how games know when you press buttons,
+collect coins or defeat enemies? Learn what happens behind
+the scenes when a game runs.
+</p>
+</div>
+
+<div class="card">
+<img src="resources/images/algorithms.jpg" alt="Algorithms">
+
+<h2>Algorithms</h2>
+
+<p>
+Algorithms are instructions that tell games what to do.
+They help games update scores, move characters and
+respond to players.
+</p>
+</div>
+
+<div class="card">
+<img src="resources/images/ai.jpg" alt="Artificial Intelligence">
+
+<h2>Artificial Intelligence</h2>
+
+<p>
+AI helps computer-controlled characters make decisions,
+follow players and react to what happens in the game.
+</p>
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="card">
+<img src="resources/images/graphics.png" alt="Graphics">
+
+<h2>Graphics & Animation</h2>
+
+<p>
+Graphics create the game's world while animations make
+characters and objects move smoothly on the screen.
+</p>
+</div>
+
+<div class="card">
+<img src="resources/images/physics.jpg" alt="Physics">
+
+<h2>Physics</h2>
+
+<p>
+Physics makes movement realistic by controlling jumping,
+falling, collisions and object interactions.
+</p>
+</div>
+
+<div class="card">
+<img src="resources/images/sound.jpg" alt="Sound">
+
+<h2>Sound Effects</h2>
+
+<p>
+Game music and sound effects make games more exciting
+and help players understand what is happening.
+</p>
+</div>
+
+</div>
+
+<div class="footer">
+&copy; 2026 How Do Games Really Work? Educational Resource
+</div>
+
+</body>
+</html>
